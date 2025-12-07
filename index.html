@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📊 Daily Habit Tracker</h1>
+            <p class="subtitle">Track your habits and visualize your progress</p>
+        </header>
+
+        <div class="main-content">
+            <section class="habit-input-section">
+                <h2>Add New Habit</h2>
+                <div class="input-group">
+                    <input type="text" id="habitInput" placeholder="Enter habit name (e.g., Exercise, Read, Meditate)">
+                    <button id="addHabitBtn" class="btn btn-primary">Add Habit</button>
+                </div>
+            </section>
+
+            <section class="habits-section">
+                <h2>Your Habits</h2>
+                <div id="habitsList" class="habits-list">
+                    <!-- Habits will be dynamically added here -->
+                </div>
+            </section>
+
+            <section class="graph-section">
+                <h2>Progress Overview</h2>
+                <div class="graph-container">
+                    <canvas id="progressChart"></canvas>
+                </div>
+                <div class="date-navigation">
+                    <button id="prevWeek" class="btn btn-secondary">← Previous Week</button>
+                    <span id="dateRange" class="date-range"></span>
+                    <button id="nextWeek" class="btn btn-secondary">Next Week →</button>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
